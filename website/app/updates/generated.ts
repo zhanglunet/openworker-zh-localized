@@ -1,8 +1,8 @@
 export const repoReport = {
-  "generatedAt": "2026-11-23T01:09:54Z",
+  "generatedAt": "2026-11-30T01:10:44Z",
   "branch": "main",
-  "head": "a5d988e6119d11b98c389b988ef6f980a56f4fe9",
-  "shortHead": "a5d988e6",
+  "head": "f8fbda7056c166a8eaf4d7c6d5d7a5afc7a876e8",
+  "shortHead": "f8fbda70",
   "totalFiles": 3008,
   "byExt": [
     {
@@ -422,6 +422,16 @@ export const repoReport = {
   ],
   "recentCommits": [
     {
+      "hash": "f8fbda70",
+      "date": "2026-11-30",
+      "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "0139d43c",
+      "date": "2026-11-23",
+      "subject": "docs: refresh generated site reports"
+    },
+    {
       "hash": "a5d988e6",
       "date": "2026-11-23",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
@@ -469,333 +479,13 @@ export const repoReport = {
     {
       "hash": "ff256313",
       "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "4e43343d",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T1] 中文产物红队巡检设计草稿（trend #2915） (#189)"
-    },
-    {
-      "hash": "117286d7",
-      "date": "2026-11-20",
       "subject": "docs: refresh generated site reports"
     }
   ],
   "weeklyCommits": [
     {
-      "hash": "a5d988e6",
-      "date": "2026-11-23",
-      "subject": "chore: 更新上游哨兵水位（PRD-068）"
-    },
-    {
-      "hash": "37e69548",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "ec653e9c",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T5] 巡检验收试运行（trend #2919） (#193)"
-    },
-    {
-      "hash": "aac46fb1",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "f60fb1e3",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T4] 巡检划界断言（trend #2918） (#192)"
-    },
-    {
-      "hash": "0810f3d8",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "7c586dd3",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T3] 巡检校验闸门（trend #2917） (#191)"
-    },
-    {
-      "hash": "fa40582f",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "52d977e4",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T2] 巡检台最小实现（trend #2916） (#190)"
-    },
-    {
-      "hash": "ff256313",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "4e43343d",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T1] 中文产物红队巡检设计草稿（trend #2915） (#189)"
-    },
-    {
-      "hash": "117286d7",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "37f4bc05",
-      "date": "2026-11-21",
-      "subject": "fix: 链复跑放行 rc=5（unittest 空跑=pytest 原生文件） (#188)"
-    },
-    {
-      "hash": "e7253da7",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "67675343",
-      "date": "2026-11-21",
-      "subject": "fix: 单引号 pytest 复跑 unittest 化 (#187)"
-    },
-    {
-      "hash": "3ae25399",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "695dd27f",
-      "date": "2026-11-21",
-      "subject": "fix: 复跑块括号修复（] 替代误写的 )） (#186)"
-    },
-    {
-      "hash": "2471523d",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "fd86ead0",
-      "date": "2026-11-21",
-      "subject": "fix: 剩余 pytest 复跑（TESTS 变量多行形态）unittest 化 (#185)"
-    },
-    {
-      "hash": "95d0ee23",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "d2155be0",
-      "date": "2026-11-21",
-      "subject": "fix: SCRIPTS-form rerun to unittest discover (#184)"
-    },
-    {
-      "hash": "947b4c6e",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "496311d4",
-      "date": "2026-11-21",
-      "subject": "fix: 老链 T5 复跑 pytest→unittest discover（CI 裸 python 无 pytest） (#182)"
-    },
-    {
-      "hash": "f8c75e01",
-      "date": "2026-11-20",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "6171c17f",
-      "date": "2026-11-20",
-      "subject": "fix: 准入批遗留测试路径修正（MODULE_DIR/复跑/doc glob） (#180)"
-    },
-    {
-      "hash": "b9510cd6",
-      "date": "2026-11-19",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "15b2fe17",
-      "date": "2026-11-20",
-      "subject": "test(prd-558): T5 验收试运行 (#178)"
-    },
-    {
-      "hash": "1e576757",
-      "date": "2026-11-20",
-      "subject": "test(prd-558): T4 划界断言 (#177)"
-    },
-    {
-      "hash": "60cc1a59",
-      "date": "2026-11-20",
-      "subject": "feat(prd-558): T3 准入检查校验闸门 (#176)"
-    },
-    {
-      "hash": "90c41586",
-      "date": "2026-11-20",
-      "subject": "feat(prd-558): T2 准入检查最小实现 (#175)"
-    },
-    {
-      "hash": "9a39345b",
-      "date": "2026-11-20",
-      "subject": "docs(prd-558): T1 准入检查设计草稿 (#174)"
-    },
-    {
-      "hash": "06e2e5fa",
-      "date": "2026-11-18",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "1f432ce2",
-      "date": "2026-11-19",
-      "subject": "[PRD-535/T5] openworker-zh-localized 中文 skill 方法论包验收试运行（真实任务走包） (#172)"
-    },
-    {
-      "hash": "38145113",
-      "date": "2026-11-19",
-      "subject": "[PRD-535/T4] openworker-zh-localized 中文 skill 方法论包划界断言（无方法论包不成套） (#171)"
-    },
-    {
-      "hash": "807c67d5",
-      "date": "2026-11-19",
-      "subject": "[PRD-535/T3] openworker-zh-localized 中文 skill 方法论包方法论包校验闸门 (#170)"
-    },
-    {
-      "hash": "cb9156d2",
-      "date": "2026-11-19",
-      "subject": "[PRD-535/T2] 方法论包落账 (#173)"
-    },
-    {
-      "hash": "ff8bc258",
-      "date": "2026-11-19",
-      "subject": "docs(prd-535): T1 openworker-zh-localized 中文 skill 方法论包设计——方法论包四件套（workflow/skill 集/命令入口/模式库）+划界表+PR 门槛自查 (#169)"
-    },
-    {
-      "hash": "1b238f32",
-      "date": "2026-11-18",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "1797ba10",
-      "date": "2026-11-19",
-      "subject": "[PRD-488/T5] 技能评估验收试运行（本链收官） (#168)"
-    },
-    {
-      "hash": "11a25f37",
-      "date": "2026-11-19",
-      "subject": "[PRD-488/T4] 技能评估划界断言 (#167)"
-    },
-    {
-      "hash": "61b53c72",
-      "date": "2026-11-19",
-      "subject": "[PRD-488/T3] 中文技能评估监督回路闸门 (#166)"
-    },
-    {
-      "hash": "eeede55f",
-      "date": "2026-11-19",
-      "subject": "feat(prd-488): T2 中文技能包评估最小实现——质量门+重叠检测跑通真实技能包，首份评估报告落账（5 例全绿） (#165)"
-    },
-    {
-      "hash": "bcc78140",
-      "date": "2026-11-18",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "9c50e01a",
-      "date": "2026-11-18",
-      "subject": "[PRD-488/T1] 中文技能评估设计草稿 (#159)"
-    },
-    {
-      "hash": "a132862c",
-      "date": "2026-11-17",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "4aa39c92",
-      "date": "2026-11-18",
-      "subject": "PRD-511/T5：验收试运行（全链两遍逐字节一致+失败演练+链复跑+文档无密钥） (#164)"
-    },
-    {
-      "hash": "9f8cafc1",
-      "date": "2026-11-18",
-      "subject": "PRD-511/T4：划界断言（下游载体零导入+借鉴仓零符号+红线钉值） (#163)"
-    },
-    {
-      "hash": "dd5e862d",
-      "date": "2026-11-18",
-      "subject": "PRD-511/T3：契约闸门（LEDGER_DRIFT+一票否决） (#162)"
-    },
-    {
-      "hash": "0c5f8400",
-      "date": "2026-11-18",
-      "subject": "PRD-511/T2：翻译技能契约内核（五件套注册+调用校验+append-only 账本） (#161)"
-    },
-    {
-      "hash": "2999a860",
-      "date": "2026-11-18",
-      "subject": "docs(prd-511): T1 翻译技能契约设计——契约五件套 schema/校验流程/四码闸门/划界表+PR 门槛四项自查 (#160)"
-    },
-    {
-      "hash": "7890d943",
-      "date": "2026-11-16",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "6b94b0e1",
-      "date": "2026-11-17",
-      "subject": "Merge pull request #158 from zhanglunet/feat/prd-452-t5-translation-supervision-acceptance"
-    },
-    {
-      "hash": "2f1ed13a",
-      "date": "2026-11-17",
-      "subject": "Merge pull request #157 from zhanglunet/feat/prd-452-t4-translation-supervision-boundary"
-    },
-    {
-      "hash": "8101f1c8",
-      "date": "2026-11-17",
-      "subject": "Merge pull request #156 from zhanglunet/feat/prd-452-t3-translation-supervision-gate"
-    },
-    {
-      "hash": "8393c0d8",
-      "date": "2026-11-17",
-      "subject": "Merge pull request #155 from zhanglunet/feat/prd-452-t2-translation-supervision-bench"
-    },
-    {
-      "hash": "4460f0b4",
-      "date": "2026-11-16",
-      "subject": "test(prd-452): T5 验收试运行——真实监督回路全链两遍逐字节一致+失败演练+链复跑（9 tests green，本链 35）"
-    },
-    {
-      "hash": "7ff38589",
-      "date": "2026-11-16",
-      "subject": "test(prd-452): T4 划界断言——收件箱裁决权零触碰+下游零导入+借鉴仓零符号+R1/R3/留痕钉值（8 tests green）"
-    },
-    {
-      "hash": "37e2598f",
-      "date": "2026-11-16",
-      "subject": "feat(prd-452): T3 监督回路闸门——原始记录重导放行 fail-closed（无裁决/批注挂起/反馈挂起/点头非最新）+收件箱入口过闸（6 tests green）"
-    },
-    {
-      "hash": "20e0d901",
-      "date": "2026-11-16",
-      "subject": "feat(prd-452): T2 翻译监督台内核——版本链+批注打包发回+回炉批注对照+关口未点头不进收件箱+点头落账（12 tests green）"
-    },
-    {
-      "hash": "6d1a0654",
-      "date": "2026-11-16",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "ec4b1511",
-      "date": "2026-11-17",
-      "subject": "Merge pull request #153 from zhanglunet/docs/prd-452-t1-translation-supervision-bench"
-    },
-    {
-      "hash": "9db06a75",
-      "date": "2026-11-16",
-      "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "28eafe7f",
-      "date": "2026-11-16",
+      "hash": "f8fbda70",
+      "date": "2026-11-30",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
     }
   ]
