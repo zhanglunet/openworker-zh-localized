@@ -1,8 +1,8 @@
 export const repoReport = {
-  "generatedAt": "2026-11-30T01:10:44Z",
+  "generatedAt": "2026-12-07T01:10:27Z",
   "branch": "main",
-  "head": "f8fbda7056c166a8eaf4d7c6d5d7a5afc7a876e8",
-  "shortHead": "f8fbda70",
+  "head": "97e4c452ea721a8cfeeb28c3c4a062d736e15ed2",
+  "shortHead": "97e4c452",
   "totalFiles": 3008,
   "byExt": [
     {
@@ -422,6 +422,16 @@ export const repoReport = {
   ],
   "recentCommits": [
     {
+      "hash": "97e4c452",
+      "date": "2026-12-07",
+      "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "d138818a",
+      "date": "2026-11-30",
+      "subject": "docs: refresh generated site reports"
+    },
+    {
       "hash": "f8fbda70",
       "date": "2026-11-30",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
@@ -470,23 +480,18 @@ export const repoReport = {
       "hash": "fa40582f",
       "date": "2026-11-21",
       "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "52d977e4",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T2] 巡检台最小实现（trend #2916） (#190)"
-    },
-    {
-      "hash": "ff256313",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
     }
   ],
   "weeklyCommits": [
     {
-      "hash": "f8fbda70",
-      "date": "2026-11-30",
+      "hash": "97e4c452",
+      "date": "2026-12-07",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "d138818a",
+      "date": "2026-11-30",
+      "subject": "docs: refresh generated site reports"
     }
   ]
 } as const;
