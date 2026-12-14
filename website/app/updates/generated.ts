@@ -1,8 +1,8 @@
 export const repoReport = {
-  "generatedAt": "2026-12-07T01:10:27Z",
+  "generatedAt": "2026-12-14T15:19:53Z",
   "branch": "main",
-  "head": "97e4c452ea721a8cfeeb28c3c4a062d736e15ed2",
-  "shortHead": "97e4c452",
+  "head": "a90eda4977559846b62fe5796178e20ede53a5c0",
+  "shortHead": "a90eda49",
   "totalFiles": 3008,
   "byExt": [
     {
@@ -422,6 +422,16 @@ export const repoReport = {
   ],
   "recentCommits": [
     {
+      "hash": "a90eda49",
+      "date": "2026-12-14",
+      "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "de7747ae",
+      "date": "2026-12-07",
+      "subject": "docs: refresh generated site reports"
+    },
+    {
       "hash": "97e4c452",
       "date": "2026-12-07",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
@@ -470,28 +480,13 @@ export const repoReport = {
       "hash": "0810f3d8",
       "date": "2026-11-21",
       "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "7c586dd3",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T3] 巡检校验闸门（trend #2917） (#191)"
-    },
-    {
-      "hash": "fa40582f",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
     }
   ],
   "weeklyCommits": [
     {
-      "hash": "97e4c452",
-      "date": "2026-12-07",
+      "hash": "a90eda49",
+      "date": "2026-12-14",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
-    },
-    {
-      "hash": "d138818a",
-      "date": "2026-11-30",
-      "subject": "docs: refresh generated site reports"
     }
   ]
 } as const;
