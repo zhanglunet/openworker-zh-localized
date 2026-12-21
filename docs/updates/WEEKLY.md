@@ -1,9 +1,11 @@
 # OpenWorker 中文站周报
 
-生成时间：2026-12-14T15:19:53Z
+生成时间：2026-12-21T01:14:27Z
 
 ## 本周概览
 
+- 2026-12-21 e6b2afe8 chore: 更新上游哨兵水位（PRD-068）
+- 2026-12-14 71da33d9 docs: refresh generated site reports
 - 2026-12-14 a90eda49 chore: 更新上游哨兵水位（PRD-068）
 
 ## 维护建议

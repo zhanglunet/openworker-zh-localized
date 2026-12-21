@@ -1,8 +1,8 @@
 export const repoReport = {
-  "generatedAt": "2026-12-14T15:19:53Z",
+  "generatedAt": "2026-12-21T01:14:27Z",
   "branch": "main",
-  "head": "a90eda4977559846b62fe5796178e20ede53a5c0",
-  "shortHead": "a90eda49",
+  "head": "e6b2afe8950fec5c0500efadc8178c7db46a42a1",
+  "shortHead": "e6b2afe8",
   "totalFiles": 3008,
   "byExt": [
     {
@@ -422,6 +422,16 @@ export const repoReport = {
   ],
   "recentCommits": [
     {
+      "hash": "e6b2afe8",
+      "date": "2026-12-21",
+      "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "71da33d9",
+      "date": "2026-12-14",
+      "subject": "docs: refresh generated site reports"
+    },
+    {
       "hash": "a90eda49",
       "date": "2026-12-14",
       "subject": "chore: 更新上游哨兵水位（PRD-068）"
@@ -470,19 +480,19 @@ export const repoReport = {
       "hash": "aac46fb1",
       "date": "2026-11-21",
       "subject": "docs: refresh generated site reports"
-    },
-    {
-      "hash": "f60fb1e3",
-      "date": "2026-11-21",
-      "subject": "[PRD-581/T4] 巡检划界断言（trend #2918） (#192)"
-    },
-    {
-      "hash": "0810f3d8",
-      "date": "2026-11-21",
-      "subject": "docs: refresh generated site reports"
     }
   ],
   "weeklyCommits": [
+    {
+      "hash": "e6b2afe8",
+      "date": "2026-12-21",
+      "subject": "chore: 更新上游哨兵水位（PRD-068）"
+    },
+    {
+      "hash": "71da33d9",
+      "date": "2026-12-14",
+      "subject": "docs: refresh generated site reports"
+    },
     {
       "hash": "a90eda49",
       "date": "2026-12-14",
